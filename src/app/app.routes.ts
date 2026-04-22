@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
-import { InputSignalComponent } from './input-signal/input-signal.component';
-import { OutputSignalComponent } from './output-signal/output-signal.component';
+import { InputSignalComponent } from './input-signal/input-signal';
+import { OutputSignalComponent } from './output-signal/output-signal';
 
 export const routes: Routes = [
   { path: 'input-signal', component: InputSignalComponent },
